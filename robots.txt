@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pent1162.github.io/biotech-catalysts/sitemap.xml
