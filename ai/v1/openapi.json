@@ -1,0 +1,119 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Biotech Catalyst Radar — FDA PDUFA Dates, Biotech 13F & Clinical Trials API",
+  "version": "1.2.0",
+  "description": "Static, read-only public-filing JSON. Free tier: compact PDUFA monthly preview (ticker, company, month), aggregate 13F increase/decrease counts, full trials/guided_events/conferences, and one historical expired sample ticker (/ai/v1/sample_ticker.json). Paid tier (x402 USDC on Base or $20 30-day API key): full 6-month exact PDUFA dates with flags & SEC 8-K excerpts ($0.02), 23 specialist-fund 13F share counts ($0.02), 90-day catalyst+13F overlap ($0.04), single-ticker bundles ($0.04), and daily filing diffs ($0.02). Not investment advice."
+ },
+ "servers": [
+  {
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1"
+  }
+ ],
+ "paths": {
+  "/pdufa.json": {
+   "get": {
+    "operationId": "get_pdufa",
+    "summary": "FDA PDUFA target action months (compact preview), next 6 months",
+    "description": "PDUFA dates are FDA goal dates, not decision dates; the FDA can act early or extend. Dates are extracted by script from SEC 8-K filings and can be wrong. Decided applications can remain listed: check the flags.",
+    "responses": {
+     "200": {
+      "description": "Object with a records array",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/guided_events.json": {
+   "get": {
+    "operationId": "get_guided_events",
+    "summary": "Company-guided clinical and regulatory events",
+    "description": "Timing stated by the company in SEC filings. A period such as 2026-Q4 means any time in that quarter; period_end is only its last day.",
+    "responses": {
+     "200": {
+      "description": "Object with a records array",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/trials.json": {
+   "get": {
+    "operationId": "get_trials",
+    "summary": "Estimated primary completion dates from ClinicalTrials.gov, next 6 months",
+    "description": "Estimated primary completion dates from ClinicalTrials.gov. This is when the last participant is measured for the primary endpoint, not when results are published.",
+    "responses": {
+     "200": {
+      "description": "Object with a records array",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/conferences.json": {
+   "get": {
+    "operationId": "get_conferences",
+    "summary": "Upcoming medical and investor conferences",
+    "description": "Maintained by hand. Check the organiser's site.",
+    "responses": {
+     "200": {
+      "description": "Object with a records array",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/funds_13f.json": {
+   "get": {
+    "operationId": "get_funds_13f",
+    "summary": "Differences in reported share counts between consecutive 13F filings of 23 specialist biotech funds",
+    "description": "Share counts compared between each fund's two most recent 13F filings, which can be up to 45 days late. Differences within 10% are left out. Holdings are matched by US ticker, so a change of CUSIP alone is not shown as an exit plus a new holding. Notes and other debt reported as principal amounts are left out, and so are holdings without a US ticker match. A holding that is missing from the earlier filing can also be a private holding that became reportable after an IPO. Not adjusted for stock splits.",
+    "responses": {
+     "200": {
+      "description": "Object with a records array",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/index.json": {
+   "get": {
+    "operationId": "get_index",
+    "summary": "Update time, record counts and URLs",
+    "responses": {
+     "200": {
+      "description": "Index",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
+  "/sample_ticker.json": {
+   "get": {
+    "operationId": "get_sample_ticker",
+    "summary": "Free historical/expired sample of the paid single-ticker bundle schema",
+    "description": "One historical company with an already-passed PDUFA date, SEC 8-K verbatim excerpt, and specialist-fund 13F share-count changes. Shows the exact paid /paid/v1/tickers/{TICKER}.json format without exposing active upcoming paid PDUFA dates.",
+    "responses": {
+     "200": {
+      "description": "Historical sample ticker JSON object",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}

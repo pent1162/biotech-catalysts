@@ -1,0 +1,16 @@
+{
+ "dataset": "conferences",
+ "title": "Upcoming medical and investor conferences",
+ "generated_at": "2026-12-28T22:35Z",
+ "retrieved_at": "2026-11-22T06:13Z",
+ "count": 3,
+ "ordering": "chronological by start date, then alphabetical by name",
+ "limitations": "Maintained by hand. Check the organiser's site.",
+ "flag_meanings": {
+  "date_unconfirmed": "Taken from a secondary page, not confirmed on the organiser's own site."
+ },
+ "records": [
+{"id":"conference:J.P. Morgan Healthcare Conference 2027","name":"J.P. Morgan Healthcare Conference 2027","start":"2027-01-11","end":"2027-01-14","location":"San Francisco","flags":["date_unconfirmed"],"source_url":"https://www.genomics.com/events/2027-jp-morgan-healthcare-conference"},
+{"id":"conference:AACR Annual Meeting 2027","name":"AACR Annual Meeting 2027","start":"2027-04-02","end":"2027-04-07","location":"Orlando","flags":["date_unconfirmed"],"source_url":"https://www.jshem.or.jp/others/kanrenkokusai/"},
+{"id":"conference:ASCO Annual Meeting 2027","name":"ASCO Annual Meeting 2027","start":"2027-06-04","end":"2027-06-08","location":"Chicago","flags":[],"source_url":"https://conferences.asco.org/am/dates-know"}
+]}

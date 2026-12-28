@@ -1,0 +1,57 @@
+{
+ "sample_notice": "Historical/expired sample of the paid /paid/v1/tickers/{TICKER}.json bundle format. The PDUFA date below has already passed; no active upcoming paid PDUFA dates are included. Paid per-ticker endpoints ($0.04 USDC via x402 or 30-day API key) return this exact schema for active upcoming catalysts.",
+ "ticker": "MLYS",
+ "company": "Mineralys Therapeutics, Inc.",
+ "pdufa": [
+  {
+   "id": "pdufa:MLYS:2026-12-22",
+   "cik": 1933414,
+   "date": "2026-12-22",
+   "first_disclosed": "2026-03-09",
+   "flags": [],
+   "evidence": {
+    "quote": "mercialization plans for lorundrostat are on track ahead of PDUFA target date of December 22, 2026 – – New analyses from the pivotal Launch-HTN trial showed 46% of participants with uncontrolled or resistant hypertension receiving lorundrostat 50 mg achieved the AHA/ACC guideline",
+    "filed": "2026-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000142/mlys2026q38kex991.htm"
+   },
+   "fda_news": [
+    {
+     "date": "2026-12-21",
+     "mentions": "approval",
+     "published_by": "SEC 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm"
+    }
+   ]
+  }
+ ],
+ "funds_13f": {
+  "id": "13f:MLYS",
+  "filings_increased_count": 0,
+  "filings_decreased_count": 2,
+  "changes": [
+   {
+    "fund": "Logos",
+    "shares_before": 1050000,
+    "shares_after": 0,
+    "share_delta": -1050000,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "OrbiMed",
+    "shares_before": 2110300,
+    "shares_after": 1454572,
+    "share_delta": -655728,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   }
+  ]
+ },
+ "limitations": {
+  "pdufa": "PDUFA dates are FDA goal dates, not decision dates; the FDA can act early or extend. Dates are extracted by script from SEC 8-K filings and can be wrong. Decided applications can remain listed: check the flags.",
+  "funds_13f": "Share counts compared between each fund's two most recent 13F filings, which can be up to 45 days late. Differences within 10% are left out. Holdings are matched by US ticker, so a change of CUSIP alone is not shown as an exit plus a new holding. Notes and other debt reported as principal amounts are left out, and so are holdings without a US ticker match. A holding that is missing from the earlier filing can also be a private holding that became reportable after an IPO. Not adjusted for stock splits."
+ },
+ "content_updated": "2026-12-29",
+ "checked_at": "2026-12-28T22:35Z",
+ "retrieved_at": "2026-12-25T03:24Z"
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Biotech Catalyst Radar",
+ "generated_at": "2026-12-28T22:35Z",
+ "guide": "https://pent1162.github.io/biotech-catalysts/ai/index.md",
+ "openapi": "https://pent1162.github.io/biotech-catalysts/ai/v1/openapi.json",
+ "datasets": [
+  {
+   "name": "pdufa",
+   "title": "FDA PDUFA target action months (compact preview), next 6 months",
+   "count": 39,
+   "retrieved_at": "2026-12-25T03:24Z",
+   "ordering": "chronological by month, then alphabetical by ticker",
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/pdufa.json"
+  },
+  {
+   "name": "guided_events",
+   "title": "Company-guided clinical and regulatory events",
+   "count": 9,
+   "retrieved_at": "2026-12-28T22:31Z",
+   "ordering": "chronological by period_end, then alphabetical by ticker",
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/guided_events.json"
+  },
+  {
+   "name": "trials",
+   "title": "Estimated primary completion dates from ClinicalTrials.gov, next 6 months",
+   "count": 74,
+   "retrieved_at": "2026-12-28T22:31Z",
+   "ordering": "chronological by estimated_primary_completion, then alphabetical by ticker",
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/trials.json"
+  },
+  {
+   "name": "conferences",
+   "title": "Upcoming medical and investor conferences",
+   "count": 3,
+   "retrieved_at": "2026-11-22T06:13Z",
+   "ordering": "chronological by start date, then alphabetical by name",
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/conferences.json"
+  },
+  {
+   "name": "funds_13f",
+   "title": "Differences in reported share counts between consecutive 13F filings of 23 specialist biotech funds",
+   "count": 389,
+   "retrieved_at": "2026-12-28T22:34Z",
+   "ordering": "alphabetical by ticker",
+   "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/funds_13f.json"
+  }
+ ],
+ "overlap_90d_count": 23,
+ "changes_count": 33,
+ "paid_teasers": {
+  "overlap_90d_count": 23,
+  "overlap_90d_url": "https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/overlap_90d.json",
+  "overlap_90d_price_usd": "0.04",
+  "changes_count": 33,
+  "changes_url": "https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/changes.json",
+  "changes_price_usd": "0.02",
+  "paid_guide": "https://biotech-agent-gateway.pent1162.workers.dev/paid/index.md"
+ },
+ "sample_ticker": "https://pent1162.github.io/biotech-catalysts/ai/v1/sample_ticker.json"
+}
