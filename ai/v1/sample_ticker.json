@@ -51,7 +51,7 @@
   "pdufa": "PDUFA dates are FDA goal dates, not decision dates; the FDA can act early or extend. Dates are extracted by script from SEC 8-K filings and can be wrong. Decided applications can remain listed: check the flags.",
   "funds_13f": "Share counts compared between each fund's two most recent 13F filings, which can be up to 45 days late. Differences within 10% are left out. Holdings are matched by US ticker, so a change of CUSIP alone is not shown as an exit plus a new holding. Notes and other debt reported as principal amounts are left out, and so are holdings without a US ticker match. A holding that is missing from the earlier filing can also be a private holding that became reportable after an IPO. Not adjusted for stock splits."
  },
- "content_updated": "2026-12-29",
- "checked_at": "2026-12-28T22:35Z",
+ "content_updated": "2026-12-30",
+ "checked_at": "2026-12-29T22:35Z",
  "retrieved_at": "2026-12-25T03:24Z"
 }

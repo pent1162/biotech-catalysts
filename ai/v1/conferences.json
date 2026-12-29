@@ -1,7 +1,7 @@
 {
  "dataset": "conferences",
  "title": "Upcoming medical and investor conferences",
- "generated_at": "2026-12-28T22:35Z",
+ "generated_at": "2026-12-29T22:35Z",
  "retrieved_at": "2026-11-22T06:13Z",
  "count": 3,
  "ordering": "chronological by start date, then alphabetical by name",
