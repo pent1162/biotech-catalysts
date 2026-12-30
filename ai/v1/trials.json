@@ -1,9 +1,9 @@
 {
  "dataset": "trials",
  "title": "Estimated primary completion dates from ClinicalTrials.gov, next 6 months",
- "generated_at": "2026-12-29T22:35Z",
- "retrieved_at": "2026-12-29T22:32Z",
- "count": 78,
+ "generated_at": "2026-12-30T22:43Z",
+ "retrieved_at": "2026-12-30T22:31Z",
+ "count": 77,
  "ordering": "chronological by estimated_primary_completion, then alphabetical by ticker",
  "limitations": "Estimated primary completion dates from ClinicalTrials.gov. This is when the last participant is measured for the primary endpoint, not when results are published.",
  "records": [
@@ -15,7 +15,6 @@
 {"id":"trial:KRYS:NCT07016750","ticker":"KRYS","company":"Krystal Biotech, Inc.","nct_id":"NCT07016750","title":"A Study Comparing KB803 and Matched Placebo in Patients With Dystrophic Epidermolysis Bullosa","phase":"Phase 3","status":"RECRUITING","estimated_primary_completion":"2026-12","enrollment":16,"conditions":"Dystrophic Epidermolysis Bullosa; DEB - Dystrophic Epidermolysis Bullosa; Recessive Dystrophic Epidermolysis Bullosa","sponsor":"Krystal Biotech, Inc.","source_url":"https://clinicaltrials.gov/study/NCT07016750"},
 {"id":"trial:PRAX:NCT07010471","ticker":"PRAX","company":"Praxis Precision Medicines, Inc.","nct_id":"NCT07010471","title":"A Clinical Trial for Participants With DEE to Assess Efficacy, Safety, Tolerability, and PK of Relutrigine","phase":"Phase 3","status":"ACTIVE_NOT_RECRUITING","estimated_primary_completion":"2026-12","enrollment":160,"conditions":"Developmental and Epileptic Encephalopathy 1","sponsor":"Praxis Precision Medicines","source_url":"https://clinicaltrials.gov/study/NCT07010471"},
 {"id":"trial:PRAX:NCT07019922","ticker":"PRAX","company":"Praxis Precision Medicines, Inc.","nct_id":"NCT07019922","title":"A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety","phase":"Phase 3","status":"RECRUITING","estimated_primary_completion":"2026-12","enrollment":40,"conditions":"Epileptic Encephalopathy; SCN2A Encephalopathy","sponsor":"Praxis Precision Medicines","source_url":"https://clinicaltrials.gov/study/NCT07019922"},
-{"id":"trial:SLS:NCT04588922","ticker":"SLS","company":"SELLAS Life Sciences Group, Inc.","nct_id":"NCT04588922","title":"Study of SLS009 (Formerly GFH009) a Potent Highly Selective CDK9 Inhibitor in Patients With Hematologic Malignancies and High-Risk Newly Diagnosed AML","phase":"Phase 1/Phase 2","status":"RECRUITING","estimated_primary_completion":"2026-12-30","enrollment":160,"conditions":"Hematologic Malignancies","sponsor":"Sellas Life Sciences Group","source_url":"https://clinicaltrials.gov/study/NCT04588922"},
 {"id":"trial:SRPT:NCT06138743","ticker":"SRPT","company":"Sarepta Therapeutics, Inc.","nct_id":"NCT06138743","title":"Study of SRP-1003 in Participants With Type 1 Myotonic Dystrophy","phase":"Phase 1/Phase 2","status":"ENROLLING_BY_INVITATION","estimated_primary_completion":"2026-12-31","enrollment":78,"conditions":"Myotonic Dystrophy 1","sponsor":"Sarepta Therapeutics, Inc.","source_url":"https://clinicaltrials.gov/study/NCT06138743"},
 {"id":"trial:ABBV:NCT06701331","ticker":"ABBV","company":"AbbVie Inc.","nct_id":"NCT06701331","title":"Safety and Efficacy of Upadacitinib in Combination With Topical Corticosteroids in Children From 2 to Less Than 12 Years of Age in Japan With Moderate to Severe Atopic Dermatitis","phase":"Phase 3","status":"ACTIVE_NOT_RECRUITING","estimated_primary_completion":"2027-01","enrollment":99,"conditions":"Atopic Dermatitis","sponsor":"AbbVie","source_url":"https://clinicaltrials.gov/study/NCT06701331"},
 {"id":"trial:MIRM:NCT05050136","ticker":"MIRM","company":"Mirum Pharmaceuticals, Inc.","nct_id":"NCT05050136","title":"A Study to Evaluate Efficacy and Safety of an Investigational Drug Named Volixibat in Patients With Itching Caused by Primary Biliary Cholangitis","phase":"Phase 2","status":"ACTIVE_NOT_RECRUITING","estimated_primary_completion":"2027-01","enrollment":333,"conditions":"Primary Biliary Cholangitis; PBC","sponsor":"Mirum Pharmaceuticals, Inc.","source_url":"https://clinicaltrials.gov/study/NCT05050136"},

@@ -1,47 +1,95 @@
 {
  "sample_notice": "Historical/expired sample of the paid /paid/v1/tickers/{TICKER}.json bundle format. The PDUFA date below has already passed; no active upcoming paid PDUFA dates are included. Paid per-ticker endpoints ($0.04 USDC via x402 or 30-day API key) return this exact schema for active upcoming catalysts.",
- "ticker": "MLYS",
- "company": "Mineralys Therapeutics, Inc.",
+ "ticker": "COGT",
+ "company": "Cogent Biosciences, Inc.",
  "pdufa": [
   {
-   "id": "pdufa:MLYS:2026-12-22",
-   "cik": 1933414,
-   "date": "2026-12-22",
-   "first_disclosed": "2026-03-09",
+   "id": "pdufa:COGT:2026-12-30",
+   "cik": 1622229,
+   "date": "2026-12-30",
+   "first_disclosed": "2026-05-05",
    "flags": [],
    "evidence": {
-    "quote": "mercialization plans for lorundrostat are on track ahead of PDUFA target date of December 22, 2026 – – New analyses from the pivotal Launch-HTN trial showed 46% of participants with uncontrolled or resistant hypertension receiving lorundrostat 50 mg achieved the AHA/ACC guideline",
-    "filed": "2026-11-04",
-    "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000142/mlys2026q38kex991.htm"
+    "quote": "lts Preparing for anticipated bezuclastinib launch in GIST; PDUFA action date November 30, 2026 NonAdvSM PDUFA target action date December 30, 2026; AdvSM PDUFA target action date June 29, 2027 Cash balance of $791.1 million expected to fund operations into late 2028 WALTHAM, Mas",
+    "filed": "2026-11-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm"
    },
    "fda_news": [
     {
-     "date": "2026-12-21",
+     "date": "2026-11-24",
      "mentions": "approval",
-     "published_by": "SEC 8-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm"
+     "published_by": "Company press release, GlobeNewswire",
+     "url": null
     }
    ]
   }
  ],
  "funds_13f": {
-  "id": "13f:MLYS",
-  "filings_increased_count": 0,
-  "filings_decreased_count": 2,
+  "id": "13f:COGT",
+  "filings_increased_count": 3,
+  "filings_decreased_count": 5,
   "changes": [
    {
-    "fund": "Logos",
-    "shares_before": 1050000,
+    "fund": "Boxer",
+    "shares_before": 225000,
     "shares_after": 0,
-    "share_delta": -1050000,
+    "share_delta": -225000,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Commodore",
+    "shares_before": 3050000,
+    "shares_after": 1265000,
+    "share_delta": -1785000,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Cormorant",
+    "shares_before": 100000,
+    "shares_after": 30000,
+    "share_delta": -70000,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Deerfield",
+    "shares_before": 5006104,
+    "shares_after": 5957000,
+    "share_delta": 950896,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Logos",
+    "shares_before": 900000,
+    "shares_after": 1250000,
+    "share_delta": 350000,
     "from_period": "2026-06-30",
     "to_period": "2026-09-30"
    },
    {
     "fund": "OrbiMed",
-    "shares_before": 2110300,
-    "shares_after": 1454572,
-    "share_delta": -655728,
+    "shares_before": 1681300,
+    "shares_after": 2003700,
+    "share_delta": 322400,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Perceptive",
+    "shares_before": 121082,
+    "shares_after": 0,
+    "share_delta": -121082,
+    "from_period": "2026-06-30",
+    "to_period": "2026-09-30"
+   },
+   {
+    "fund": "Rock Springs",
+    "shares_before": 515917,
+    "shares_after": 389363,
+    "share_delta": -126554,
     "from_period": "2026-06-30",
     "to_period": "2026-09-30"
    }
@@ -51,7 +99,7 @@
   "pdufa": "PDUFA dates are FDA goal dates, not decision dates; the FDA can act early or extend. Dates are extracted by script from SEC 8-K filings and can be wrong. Decided applications can remain listed: check the flags.",
   "funds_13f": "Share counts compared between each fund's two most recent 13F filings, which can be up to 45 days late. Differences within 10% are left out. Holdings are matched by US ticker, so a change of CUSIP alone is not shown as an exit plus a new holding. Notes and other debt reported as principal amounts are left out, and so are holdings without a US ticker match. A holding that is missing from the earlier filing can also be a private holding that became reportable after an IPO. Not adjusted for stock splits."
  },
- "content_updated": "2026-12-30",
- "checked_at": "2026-12-29T22:35Z",
+ "content_updated": "2026-12-31",
+ "checked_at": "2026-12-30T22:43Z",
  "retrieved_at": "2026-12-25T03:24Z"
 }

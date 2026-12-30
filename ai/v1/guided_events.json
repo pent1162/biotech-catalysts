@@ -1,8 +1,8 @@
 {
  "dataset": "guided_events",
  "title": "Company-guided clinical and regulatory events",
- "generated_at": "2026-12-29T22:35Z",
- "retrieved_at": "2026-12-29T22:32Z",
+ "generated_at": "2026-12-30T22:43Z",
+ "retrieved_at": "2026-12-30T22:31Z",
  "count": 9,
  "ordering": "chronological by period_end, then alphabetical by ticker",
  "limitations": "Timing stated by the company in SEC filings. A period such as 2026-Q4 means any time in that quarter; period_end is only its last day.",

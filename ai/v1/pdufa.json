@@ -1,9 +1,9 @@
 {
  "dataset": "pdufa",
  "title": "FDA PDUFA target action months (compact preview), next 6 months",
- "generated_at": "2026-12-29T22:35Z",
+ "generated_at": "2026-12-30T22:43Z",
  "retrieved_at": "2026-12-25T03:24Z",
- "count": 39,
+ "count": 38,
  "ordering": "chronological by month, then alphabetical by ticker",
  "limitations": "PDUFA dates are FDA goal dates, not decision dates; the FDA can act early or extend. Dates are extracted by script from SEC 8-K filings and can be wrong. Decided applications can remain listed: check the flags.",
  "paid_endpoints": {
@@ -14,7 +14,6 @@
   "description": "Paid endpoints unlock exact 6-month PDUFA dates, first_disclosed dates, verification flags, SEC 8-K source URLs, verbatim filing excerpts, and FDA news references."
  },
  "records": [
-{"id":"pdufa:COGT:2026-12","ticker":"COGT","company":"Cogent Biosciences, Inc.","month":"2026-12"},
 {"id":"pdufa:DYN:2027-01","ticker":"DYN","company":"Dyne Therapeutics, Inc.","month":"2027-01"},
 {"id":"pdufa:INSM:2027-01","ticker":"INSM","company":"INSMED Inc","month":"2027-01"},
 {"id":"pdufa:PRAX:2027-01","ticker":"PRAX","company":"Praxis Precision Medicines, Inc.","month":"2027-01"},
