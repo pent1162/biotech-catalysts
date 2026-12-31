@@ -1,7 +1,7 @@
 # Biotech Catalyst Radar — FDA PDUFA Dates, Biotech 13F & Clinical Trials API
 
 US biotech FDA dates, clinical trial timing and specialist-fund 13F changes, as static JSON. Raw public-filing metadata only, in chronological or alphabetical order.
-Plain GET requests, no key or login. Generated 2026-12-30T22:43Z; normally updated Tuesday to Saturday, around 07:00 Taipei time.
+Plain GET requests, no key or login. Generated 2026-12-31T22:35Z; normally updated Tuesday to Saturday, around 07:00 Taipei time.
 
 ## Free vs. Paid comparison
 
@@ -10,8 +10,8 @@ Plain GET requests, no key or login. Generated 2026-12-30T22:43Z; normally updat
 | **PDUFA (`pdufa.json`)** | Compact preview only: `id`, `ticker`, `company`, `month` (`YYYY-MM`) | **$0.02** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/pdufa.json`): full 6-month exact `date`, `first_disclosed`, `flags` & `flag_meanings`, SEC 8-K `evidence` verbatim quotes & `url`, `fda_news` |
 | **13F (`funds_13f.json`)** | Aggregate counts only: `filings_increased_count`, `filings_decreased_count` | **$0.02** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/funds_13f.json`): 23 specialist biotech fund names, `shares_before`, `shares_after`, `share_delta`, `from_period`, `to_period` |
 | **Single-ticker bundle (`tickers/{TICKER}.json`)** | Historical expired sample only (`https://pent1162.github.io/biotech-catalysts/ai/v1/sample_ticker.json`) | **$0.04** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/tickers/{TICKER}.json`): active company PDUFA + 13F fund details + SEC 8-K excerpts + FDA news in one JSON request |
-| **90-day catalyst + 13F overlap (`overlap_90d.json`)** | Count teaser only (26 tickers currently) | **$0.04** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/overlap_90d.json`): companies with a public-filing catalyst within 90 days and >=1 specialist fund 13F share-count increase |
-| **Daily changes (`changes.json`)** | Count teaser only (49 recorded changes) | **$0.02** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/changes.json`): 60-day filing diff log (returns 404 without charge while 0 changes) |
+| **90-day catalyst + 13F overlap (`overlap_90d.json`)** | Count teaser only (25 tickers currently) | **$0.04** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/overlap_90d.json`): companies with a public-filing catalyst within 90 days and >=1 specialist fund 13F share-count increase |
+| **Daily changes (`changes.json`)** | Count teaser only (61 recorded changes) | **$0.02** (`https://biotech-agent-gateway.pent1162.workers.dev/paid/v1/changes.json`): 60-day filing diff log (returns 404 without charge while 0 changes) |
 | **Trials, Guided events, Conferences** | Full dataset free (`/ai/v1/trials.json`, `/ai/v1/guided_events.json`, `/ai/v1/conferences.json`) | Free (requests to `/paid/v1/` redirect 307 without charge) |
 | **30-day API key (`POST /keys/monthly`)** | — | **$20 USDC** (`POST https://pent1162.github.io/biotech-catalysts/keys/monthly`): 30-day Bearer / `X-API-Key` access to all paid endpoints |
 
@@ -24,8 +24,8 @@ Plain GET requests, no key or login. Generated 2026-12-30T22:43Z; normally updat
 ## Free datasets
 
 - [FDA PDUFA target action months (compact preview), next 6 months](https://pent1162.github.io/biotech-catalysts/ai/v1/pdufa.json): 38 records
-- [Company-guided clinical and regulatory events](https://pent1162.github.io/biotech-catalysts/ai/v1/guided_events.json): 9 records
-- [Estimated primary completion dates from ClinicalTrials.gov, next 6 months](https://pent1162.github.io/biotech-catalysts/ai/v1/trials.json): 77 records
+- [Company-guided clinical and regulatory events](https://pent1162.github.io/biotech-catalysts/ai/v1/guided_events.json): 6 records
+- [Estimated primary completion dates from ClinicalTrials.gov, next 6 months](https://pent1162.github.io/biotech-catalysts/ai/v1/trials.json): 68 records
 - [Upcoming medical and investor conferences](https://pent1162.github.io/biotech-catalysts/ai/v1/conferences.json): 3 records
 - [Differences in reported share counts between consecutive 13F filings of 23 specialist biotech funds](https://pent1162.github.io/biotech-catalysts/ai/v1/funds_13f.json): 389 records
 

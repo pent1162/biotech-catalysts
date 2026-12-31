@@ -1,7 +1,7 @@
 {
  "dataset": "pdufa",
  "title": "FDA PDUFA target action months (compact preview), next 6 months",
- "generated_at": "2026-12-30T22:43Z",
+ "generated_at": "2026-12-31T22:35Z",
  "retrieved_at": "2026-12-25T03:24Z",
  "count": 38,
  "ordering": "chronological by month, then alphabetical by ticker",

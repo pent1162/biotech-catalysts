@@ -1,18 +1,15 @@
 {
  "dataset": "guided_events",
  "title": "Company-guided clinical and regulatory events",
- "generated_at": "2026-12-30T22:43Z",
- "retrieved_at": "2026-12-30T22:31Z",
- "count": 9,
+ "generated_at": "2026-12-31T22:35Z",
+ "retrieved_at": "2026-12-31T22:31Z",
+ "count": 6,
  "ordering": "chronological by period_end, then alphabetical by ticker",
  "limitations": "Timing stated by the company in SEC filings. A period such as 2026-Q4 means any time in that quarter; period_end is only its last day.",
  "flag_meanings": {
   "review_stale": "The guided event was last checked against its SEC source more than 45 days ago."
  },
  "records": [
-{"id":"guided:CRSP:2026-H2","ticker":"CRSP","company":"CRISPR Therapeutics AG","event":"Phase 2 topline","period":"2026-H2","period_end":"2026-12-31","last_checked":"2026-10-21","flags":["review_stale"],"source_url":"https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-highlights-strategic-priorities-and-0/"},
-{"id":"guided:RGNX:2026-Q4","ticker":"RGNX","company":"REGENXBIO Inc.","event":"pivotal Phase 3 topline","period":"2026-Q4","period_end":"2026-12-31","last_checked":"2026-10-22","flags":["review_stale"],"source_url":"https://www.sec.gov/Archives/edgar/data/1590877/000119312526336716/rgnx-ex99_1.htm"},
-{"id":"guided:TGTX:2026-Q4","ticker":"TGTX","company":"TG THERAPEUTICS, INC.","event":"Phase 3 topline","period":"2026-Q4","period_end":"2026-12-31","last_checked":"2026-10-22","flags":["review_stale"],"source_url":"https://www.sec.gov/Archives/edgar/data/1001316/000162828026071870/q3-26earningsprxexx991.htm"},
 {"id":"guided:DYN:2027-01-21","ticker":"DYN","company":"Dyne Therapeutics, Inc.","event":"PDUFA","period":"2027-01-21","period_end":"2027-01-21","last_checked":"2026-10-22","flags":["review_stale"],"source_url":"https://www.sec.gov/Archives/edgar/data/1818794/000119312526323940/dyn-ex99_1.htm"},
 {"id":"guided:ARQT:2027-02-23","ticker":"ARQT","company":"Arcutis Biotherapeutics, Inc.","event":"PDUFA","period":"2027-02-23","period_end":"2027-02-23","last_checked":"2026-10-22","flags":["review_stale"],"source_url":"https://www.sec.gov/Archives/edgar/data/1787306/000178730626000049/pressreleaseex991q22026.htm"},
 {"id":"guided:NTLA:2027-03-10","ticker":"NTLA","company":"Intellia Therapeutics, Inc.","event":"PDUFA","period":"2027-03-10","period_end":"2027-03-10","last_checked":"2026-10-22","flags":["review_stale"],"source_url":"https://www.sec.gov/Archives/edgar/data/1652130/000119312526385194/ntla-ex99_1.htm"},

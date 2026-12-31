@@ -1,8 +1,8 @@
 {
  "dataset": "funds_13f",
  "title": "Differences in reported share counts between consecutive 13F filings of 23 specialist biotech funds",
- "generated_at": "2026-12-30T22:43Z",
- "retrieved_at": "2026-12-30T22:42Z",
+ "generated_at": "2026-12-31T22:35Z",
+ "retrieved_at": "2026-12-31T22:34Z",
  "count": 389,
  "ordering": "alphabetical by ticker",
  "limitations": "Share counts compared between each fund's two most recent 13F filings, which can be up to 45 days late. Differences within 10% are left out. Holdings are matched by US ticker, so a change of CUSIP alone is not shown as an exit plus a new holding. Notes and other debt reported as principal amounts are left out, and so are holdings without a US ticker match. A holding that is missing from the earlier filing can also be a private holding that became reportable after an IPO. Not adjusted for stock splits.",
