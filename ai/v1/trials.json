@@ -1,8 +1,8 @@
 {
  "dataset": "trials",
  "title": "Estimated primary completion dates from ClinicalTrials.gov, next 6 months",
- "generated_at": "2026-12-31T22:35Z",
- "retrieved_at": "2026-12-31T22:31Z",
+ "generated_at": "2027-01-01T22:35Z",
+ "retrieved_at": "2027-01-01T22:31Z",
  "count": 68,
  "ordering": "chronological by estimated_primary_completion, then alphabetical by ticker",
  "limitations": "Estimated primary completion dates from ClinicalTrials.gov. This is when the last participant is measured for the primary endpoint, not when results are published.",

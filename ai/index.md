@@ -1,7 +1,7 @@
 # Biotech Catalyst Radar — FDA PDUFA Dates, Biotech 13F & Clinical Trials API
 
 US biotech FDA dates, clinical trial timing and specialist-fund 13F changes, as static JSON. Raw public-filing metadata only, in chronological or alphabetical order.
-Plain GET requests, no key or login. Generated 2026-12-31T22:35Z; normally updated Tuesday to Saturday, around 07:00 Taipei time.
+Plain GET requests, no key or login. Generated 2027-01-01T22:35Z; normally updated Tuesday to Saturday, around 07:00 Taipei time.
 
 ## Free vs. Paid comparison
 

@@ -1,6 +1,6 @@
 {
  "name": "Biotech Catalyst Radar",
- "generated_at": "2026-12-31T22:35Z",
+ "generated_at": "2027-01-01T22:35Z",
  "guide": "https://pent1162.github.io/biotech-catalysts/ai/index.md",
  "openapi": "https://pent1162.github.io/biotech-catalysts/ai/v1/openapi.json",
  "datasets": [
@@ -16,7 +16,7 @@
    "name": "guided_events",
    "title": "Company-guided clinical and regulatory events",
    "count": 6,
-   "retrieved_at": "2026-12-31T22:31Z",
+   "retrieved_at": "2027-01-01T22:31Z",
    "ordering": "chronological by period_end, then alphabetical by ticker",
    "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/guided_events.json"
   },
@@ -24,7 +24,7 @@
    "name": "trials",
    "title": "Estimated primary completion dates from ClinicalTrials.gov, next 6 months",
    "count": 68,
-   "retrieved_at": "2026-12-31T22:31Z",
+   "retrieved_at": "2027-01-01T22:31Z",
    "ordering": "chronological by estimated_primary_completion, then alphabetical by ticker",
    "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/trials.json"
   },
@@ -40,7 +40,7 @@
    "name": "funds_13f",
    "title": "Differences in reported share counts between consecutive 13F filings of 23 specialist biotech funds",
    "count": 389,
-   "retrieved_at": "2026-12-31T22:34Z",
+   "retrieved_at": "2027-01-01T22:34Z",
    "ordering": "alphabetical by ticker",
    "url": "https://pent1162.github.io/biotech-catalysts/ai/v1/funds_13f.json"
   }
